@@ -3,12 +3,13 @@ package Tests;
 import com.codeborne.selenide.Configuration;
 import com.saucedemo.Pages.LoginPage;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
 public class LoginPageTest {
 
 
-    @Test
+    @BeforeTest
     public void homePageTest(){
         LoginPage login = LoginPage.loginPage();
 
@@ -21,6 +22,5 @@ public class LoginPageTest {
 
         //Click login button
         login.clickLoginBtn();
-
     }
 }

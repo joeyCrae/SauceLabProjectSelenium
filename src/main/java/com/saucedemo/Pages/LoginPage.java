@@ -1,6 +1,8 @@
 package com.saucedemo.Pages;
 
+import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.SelenideElement;
+import com.saucedemo.Utilies.Visit;
 
 import static com.codeborne.selenide.Selenide.*;
 
@@ -8,13 +10,13 @@ import static com.saucedemo.BaseUrl.BaseUrl.BASE;
 
 public class LoginPage {
 
+    Visit visit = new Visit();
     public static LoginPage loginPage() {
         return new LoginPage();
     }
 
     public void goToLogin() {
-        open(BASE);
-        webdriver().driver().getWebDriver().manage().window().maximize();
+        visit.visitWindow();
     }
 
     public SelenideElement username(){
@@ -40,8 +42,5 @@ public class LoginPage {
     public void clickLoginBtn(){
         loginBtn().click();
     }
-
-
-
 
 }

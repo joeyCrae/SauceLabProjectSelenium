@@ -11,6 +11,14 @@ public class addToCartTest extends LoginPageTest {
         //Select the first three add to cart buttons
         add.clickAddToCartBtns();
 
+        //Click the shopping cart button
+        add.clickCartBtn();
+
+        //Get the prices
+        add.logAllPrices();
+
+
+
 
 
     }

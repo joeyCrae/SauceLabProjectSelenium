@@ -41,6 +41,8 @@ public class Checkout {
         continueBtn().click();
     }
 
+
+    //Verify that the user cannot proceed if all fields are not filled (Question 6)
     public void verifyUserCannotProceed(){
         ElementsCollection fields = $$(".form_group");
         fields.forEach(field -> field.shouldBe(empty));
@@ -65,6 +67,8 @@ public class Checkout {
         errorBtn().click();
     }
 
+
+    //Filling the form with random data (Question 5)
     public void typeFirstName(){
         firstNameField().setValue(first_name);
     }

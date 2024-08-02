@@ -27,7 +27,7 @@ public class CheckoutOverview {
         return total.stream().reduce(0.0, Double::sum);
     }
 
-    //Comparing the itemTotal() method and sumOfItems() to verify that they are equal
+    //Comparing the itemTotal() method and sumOfItems() to verify that they are equal (Question 7)
     public void verifySumAndItemTotal(){
         // Asserting to check if itemTotal and sumOfItems are equal
         if (Double.compare(itemTotal(), sumOfItems()) == 0) {
@@ -52,7 +52,7 @@ public class CheckoutOverview {
         return Double.parseDouble(total.getText().replaceAll("[^\\d.]", ""));
     }
 
-    //Comparing the sumOfTaxAndItemTotal() and totalAmount() to verify that they are equal
+    //Comparing the sumOfTaxAndItemTotal() and totalAmount() to verify that they are equal (Question 8)
     public void verifyTotalAmountAndSum(){
         // Asserting to check if itemTotal and sumOfItems are equal
         if (Double.compare(sumOfTaxAndItemTotal(), totalAmount()) == 0) {
@@ -62,6 +62,8 @@ public class CheckoutOverview {
         }
     }
 
+
+    //Question 9
     public SelenideElement finishBtn(){
         return $("#finish");
     }
@@ -80,10 +82,10 @@ public class CheckoutOverview {
         }
 
     }
+
     public void verifyBadgeNumberDisappears(){
         addToCart.shoppingBadgeNumber().shouldNot(exist);
     }
-
 
 
 }

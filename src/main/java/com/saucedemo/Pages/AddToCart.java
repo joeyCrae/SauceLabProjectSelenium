@@ -27,7 +27,7 @@ public class AddToCart {
     }
 
 
-    //Verify Badge Number Increment
+    //Clicking the first three add to cart buttons and verifying Badge Number Increment (Question 1 and Question 2)
     public void verifyBadgeNumber(int badgeNumber) {
         for (int i = 0; i < badgeNumber; i++) {
             addToCartBtns().get(i).click();
@@ -51,7 +51,7 @@ public class AddToCart {
     }
 
 
-    //Getting the prices of the items as a double
+    //Getting the prices of the items as a double (Question 1)
     public List<Double> itemPrices() {
         prices.clear();
         prices().forEach(price -> {
@@ -66,7 +66,7 @@ public class AddToCart {
     }
 
 
-    //Verifying Cart items
+    //Verifying Cart items (Question 3)
     public void verifyCartItems() {
         // Find all cart items
         ElementsCollection cartItems = $$(".cart_item");
@@ -108,7 +108,8 @@ public class AddToCart {
         return $$x("//button[text()=\"Remove\"]");
     }
 
-    //Verifying Badge Number Decrement
+
+    //Verifying Badge Number Decrement (Question 4)
     public void verifyBadgeNumberDecrement(int currentBadgeNumber){
 
         //Clicking the third remove button

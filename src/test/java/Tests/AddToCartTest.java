@@ -1,12 +1,12 @@
 package Tests;
 
-import com.saucedemo.Pages.addToCart;
+import com.saucedemo.Pages.AddToCart;
 import org.testng.annotations.Test;
 
-public class addToCartTest extends LoginPageTest {
+public class AddToCartTest extends LoginPageTest {
     @Test
     public static void addToCart(){
-        addToCart add = addToCart.addTocart();
+        AddToCart add = AddToCart.addTocart();
 
         //Verifying the count of the badge number is equal to the specified number
         add.verifyBadgeNumber(3);

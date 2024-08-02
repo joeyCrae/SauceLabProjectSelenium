@@ -3,19 +3,14 @@ package com.saucedemo.Pages;
 import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.ElementsCollection;
 import com.codeborne.selenide.SelenideElement;
-import org.testng.Assert;
-
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
 
 import static com.codeborne.selenide.Condition.*;
 import static com.codeborne.selenide.Selenide.*;
 
-public class addToCart {
+public class AddToCart {
 
-    public static addToCart addTocart() {
-        return new addToCart();
+    public static AddToCart addTocart() {
+        return new AddToCart();
     }
 
     public ElementsCollection addToCartBtns() {

@@ -22,12 +22,10 @@ public class AddToCart {
         return $$x("//button[text()=\"Add to cart\"]");
     }
 
-
-    //Asserting that button changes to remove
-
     public SelenideElement shoppingBadgeNumber() {
         return $x("//span[@class=\"shopping_cart_badge\"]");
     }
+
 
     //Verify Badge Number Increment
     public void verifyBadgeNumber(int badgeNumber) {
@@ -52,6 +50,7 @@ public class AddToCart {
         return $$x("//div[@class=\"inventory_item_price\"]");
     }
 
+
     //Getting the prices of the items as a double
     public List<Double> itemPrices() {
         prices.clear();
@@ -66,12 +65,8 @@ public class AddToCart {
         return $$x("//div[@class=\"inventory_item_name\"]");
     }
 
-    //Getting the names of the items
-    public void itemNames() {
-        items().forEach(SelenideElement::getText);
-    }
 
-    //Verify Cart items
+    //Verifying Cart items
     public void verifyCartItems() {
         // Find all cart items
         ElementsCollection cartItems = $$(".cart_item");
@@ -113,6 +108,7 @@ public class AddToCart {
         return $$x("//button[text()=\"Remove\"]");
     }
 
+    //Verifying Badge Number Decrement
     public void verifyBadgeNumberDecrement(int currentBadgeNumber){
 
         //Clicking the third remove button

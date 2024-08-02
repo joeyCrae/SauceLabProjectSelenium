@@ -4,7 +4,7 @@ import com.saucedemo.Pages.AddToCart;
 import org.testng.annotations.Test;
 
 public class AddToCartTest extends LoginPageTest {
-    @Test
+    @Test(priority = 1)
     public static void addToCart(){
         AddToCart add = AddToCart.addTocart();
 

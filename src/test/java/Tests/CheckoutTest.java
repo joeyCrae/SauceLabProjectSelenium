@@ -4,7 +4,7 @@ import com.saucedemo.Pages.Checkout;
 import org.testng.annotations.Test;
 
 public class CheckoutTest extends AddToCartTest {
-    @Test
+    @Test(priority = 2)
     public void checkout(){
         Checkout checkout = Checkout.checkout();
 

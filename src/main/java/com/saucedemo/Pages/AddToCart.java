@@ -4,6 +4,9 @@ import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.ElementsCollection;
 import com.codeborne.selenide.SelenideElement;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import static com.codeborne.selenide.Condition.*;
 import static com.codeborne.selenide.Selenide.*;
 
@@ -12,6 +15,8 @@ public class AddToCart {
     public static AddToCart addTocart() {
         return new AddToCart();
     }
+
+    List<Double> prices = new ArrayList<>();
 
     public ElementsCollection addToCartBtns() {
         return $$x("//button[text()=\"Add to cart\"]");
@@ -48,11 +53,13 @@ public class AddToCart {
     }
 
     //Getting the prices of the items as a double
-    public void itemPrices() {
+    public List<Double> itemPrices() {
+        prices.clear();
         prices().forEach(price -> {
             Double priceAmount = Double.parseDouble(price.getText().replace("$", ""));
-            System.out.println(priceAmount);
+            prices.add(priceAmount);
         });
+        return prices;
     }
 
     public ElementsCollection items() {

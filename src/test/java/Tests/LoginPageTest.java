@@ -12,6 +12,7 @@ public class LoginPageTest {
     @BeforeTest
     public void homePageTest(){
         Configuration.browser = "chrome";
+        Configuration.headless = true;
 
         LoginPage login = LoginPage.loginPage();
 

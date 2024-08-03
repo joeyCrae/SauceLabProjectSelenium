@@ -11,6 +11,8 @@ public class LoginPageTest {
 
     @BeforeTest
     public void homePageTest(){
+        Configuration.browser = "chrome";
+
         LoginPage login = LoginPage.loginPage();
 
         //Access the Popups Page

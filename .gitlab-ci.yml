@@ -10,5 +10,3 @@ test:
   stage: test
   script:
     - mvn verify
-  only:
-    - schedules

@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Fri Aug 02 13:36:26 UTC 2024","Fri Aug 02 13:36:27 UTC 2024","437","All Test Suite","C:/Users/JoelBamfo/Desktop/Telekom Upskilling Labs/Assessment/src/test/java/Tests","Tests.CheckoutOverviewTest","Tests.CheckoutOverviewTest","checkoutOverviewTest","checkoutOverviewTest",""
+"passed","Fri Aug 02 13:36:25 UTC 2024","Fri Aug 02 13:36:26 UTC 2024","1248","All Test Suite","C:/Users/JoelBamfo/Desktop/Telekom Upskilling Labs/Assessment/src/test/java/Tests","Tests.CheckoutTest","Tests.CheckoutTest","checkout","checkout",""
+"passed","Fri Aug 02 13:36:24 UTC 2024","Fri Aug 02 13:36:25 UTC 2024","954","All Test Suite","C:/Users/JoelBamfo/Desktop/Telekom Upskilling Labs/Assessment/src/test/java/Tests","Tests.AddToCartTest","Tests.AddToCartTest","addToCart","addToCart",""

@@ -1,0 +1,12 @@
+stages:
+  - test
+
+image: markhobson/maven-chrome
+
+variables:
+  MAVEN_OPTS: "-Dmaven.test.failure.ignore=true"
+
+test:
+  stage: test
+  script:
+    - mvn verify
